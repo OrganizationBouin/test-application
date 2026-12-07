@@ -10,4 +10,4 @@ permissions:
 
 jobs:
   central-quality-gate:
-    uses: OrganizationBouin/central-guardrails/.github/workflows/quality-gate.yml@main
+    uses: OrganizationBouin/central-guardrails/.github/workflows/quality-gate.yml@e6bdb1fc35db85a1f0068fdd48fabc8262c73925
