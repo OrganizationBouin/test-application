@@ -3,11 +3,13 @@ name: Application CI
 on:
   pull_request:
     branches: [main]
-  workflow_dispatch:
 
 permissions:
   contents: read
+  pull-requests: read
 
 jobs:
   central-quality-gate:
-    uses: OrganizationBouin/central-guardrails/.github/workflows/quality-gate.yml@main
+    uses: OrganizationBouin/central-guardrails/.github/workflows/quality-gate.yml@002b4a6c340a5dd109b924033f967be6b405c99c
+    secrets:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
