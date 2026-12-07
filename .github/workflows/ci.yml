@@ -1,0 +1,13 @@
+name: Application CI
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  central-quality-gate:
+    uses: OrganizationBouin/central-guardrails/.github/workflows/quality-gate.yml@main
