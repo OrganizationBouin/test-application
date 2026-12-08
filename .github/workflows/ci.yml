@@ -10,6 +10,6 @@ permissions:
 
 jobs:
   central-quality-gate:
-    uses: OrganizationBouin/central-guardrails/.github/workflows/quality-gate.yml@085b5442f385f6a4b435c0eae0f8b5600d8a29b3
+    uses: OrganizationBouin/central-guardrails/.github/workflows/quality-gate.yml@d88637c6e9945ff691dd8f7cf12df0253da8d635
     secrets:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
