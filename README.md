@@ -4,3 +4,4 @@ Testing central control context.
 Testing structured security findings.
 Testing immutable review evidence.
 Testing response validation i README.md.
+Testing stop reason diagnostics
