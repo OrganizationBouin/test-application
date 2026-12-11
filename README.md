@@ -9,3 +9,4 @@ Testing optimized application review
 Testing completed manifest migration
 Testing execution group support
 Testing generic rule catalog support
+Testing grouped review with multiple skills
