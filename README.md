@@ -6,3 +6,4 @@ Testing immutable review evidence.
 Testing response validation i README.md.
 Testing stop reason diagnostics
 Testing optimized application review
+Testing completed manifest migration
