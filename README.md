@@ -1,1 +1,13 @@
 # test-application
+Testing secure logging.
+Testing central control context.
+Testing structured security findings.
+Testing immutable review evidence.
+Testing response validation i README.md.
+Testing stop reason diagnostics
+Testing optimized application review
+Testing completed manifest migration
+Testing execution group support
+Testing generic rule catalog support
+Testing grouped review with multiple skills
+Testing individual skill execution
