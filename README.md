@@ -8,3 +8,4 @@ Testing stop reason diagnostics
 Testing optimized application review
 Testing completed manifest migration
 Testing execution group support
+Testing generic rule catalog support
