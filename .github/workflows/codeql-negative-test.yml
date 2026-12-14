@@ -11,4 +11,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Synthetic security test
-        run: echo "Static analysis test only"
+        run: echo "${{ github.event.issue.title }}"
