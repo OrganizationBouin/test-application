@@ -12,3 +12,4 @@ Testing generic rule catalog support
 Testing grouped review with multiple skills
 Testing individual skill execution
 Verifying application gate after skill testing integration
+Verifying mandatory CodeQL analysis
